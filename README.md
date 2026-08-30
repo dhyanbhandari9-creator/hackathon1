@@ -33,3 +33,7 @@ Campus Bite is a web-based nutrition tracking and meal recommendation applicatio
 ##  Quick Start
 
 Since this is a single-file application, no complex installation or node module downloads are required!
+
+**IMPORTANT**
+
+To run the program use VSCode and install an extension liveserver. The files must be in a folder left click, and click on open with live server
