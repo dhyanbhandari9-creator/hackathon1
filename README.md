@@ -3,7 +3,7 @@
 
 Campus Bite is a web-based nutrition tracking and meal recommendation application designed specifically for college students. It helps users track their daily macronutrient intake, view their hostel mess menus, and discover personalized meal recommendations based on their health and fitness goals.
 
-## ✨ Features
+##  Features
 
 - **Comprehensive Nutrition Tracker:**
   - Tracks Calories, Protein, Carbohydrates, and Fats against personalized daily targets.
