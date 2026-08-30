@@ -25,7 +25,7 @@ Campus Bite is a web-based nutrition tracking and meal recommendation applicatio
 ##  Tech Stack
 
 - **Frontend:** React (via Standalone Babel in HTML), HTML5, CSS3
-- **Data Persistence:** LocalStorage API
+- **Data Persistence:** LocalStorage API, MySQL
 - **Design:** Custom Responsive CSS (Mobile & Desktop friendly)
 
 ---
